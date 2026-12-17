@@ -32,10 +32,10 @@ const hamaz = {
     location: "Malappuram, Kerala, India",
 
     currentlyLearning: [
-        "Data Structures & Algorithms",
-        "Problem Solving",
-        "Full Stack Development"
-    ],
+    "LLM Development",
+    "Large Language Models (LLMs)",
+    "AI Integration with Full Stack Applications"
+],
 
     technologies: {
         languages: ["C", "C++", "Java", "JavaScript"],
